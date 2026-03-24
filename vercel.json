@@ -1,0 +1,11 @@
+{
+  "buildCommand": "cd web/frontend && pnpm build",
+  "outputDirectory": "web/frontend/dist",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
