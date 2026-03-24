@@ -1,0 +1,17 @@
+{
+  "name": "picoclaw-web",
+  "framework": "vite",
+  "rootDirectory": "web/frontend",
+  "installCommand": "pnpm install",
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "env": {
+    "VITE_API_URL": ""
+  }
+}

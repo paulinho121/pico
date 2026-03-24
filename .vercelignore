@@ -1,0 +1,10 @@
+.git
+node_modules
+build
+bin
+tmp
+workspace/sessions
+workspace/memory
+dist
+.picoclaw
+*.exe
