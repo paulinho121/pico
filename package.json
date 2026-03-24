@@ -1,7 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "install": "cd web/frontend && pnpm install",
-    "build": "cd web/frontend && pnpm build"
+    "install": "pnpm install",
+    "build": "cd web/frontend && pnpm install && pnpm build"
   }
 }
