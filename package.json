@@ -1,7 +1,10 @@
 {
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.5.2",
   "scripts": {
-    "install": "pnpm install",
-    "build": "cd web/frontend && pnpm install && pnpm build"
+    "build": "pnpm --filter picoclaw-web build"
   }
 }
